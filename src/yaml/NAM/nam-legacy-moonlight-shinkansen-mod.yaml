@@ -94,8 +94,8 @@ variantInfo:
 ---
 group: moonlight
 name: shinkansen-n700-automata
-version: "1.0.0"
-subfolder: 710-automata
+version: "1.0.0-1"
+subfolder: 780-automata
 info:
   summary: Shinkansen N700 Automata
   description: |
